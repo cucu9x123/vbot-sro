@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VBOT &amp; VToolSro — Bot Silkroad Tiếng Việt Pro</title>
+  <meta name="description" content="Tải VBOT & VToolSro v1.0.11 — Bộ công cụ Silkroad Tiếng Việt toàn diện: Quản lý Đa Acc Pro, Auto Ghost chuẩn PK2, Tự động PvP, Luyện cấp, Đi buôn, Canh hàng." />
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --bg-card: #121722;
+      --bg-card-2: #182030;
+      --border: #253047;
+      --gold: #e5b85b;
+      --gold-dark: #c89634;
+      --gold-soft: rgba(229, 184, 91, 0.14);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --green: #34d399;
+      --blue: #38bdf8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(229, 184, 91, 0.12), transparent 36%),
+        radial-gradient(circle at 86% 12%, rgba(56, 189, 248, 0.10), transparent 32%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      background: rgba(11, 14, 20, 0.85);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #0b0e14;
+      font-weight: 900;
+      font-size: 1rem;
+      box-shadow: 0 6px 18px rgba(229, 184, 91, 0.28);
+    }
+
+    .brand span.sub {
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 184, 91, 0.35);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #0b0e14;
+      box-shadow: 0 8px 24px rgba(229, 184, 91, 0.28);
+    }
+
+    .btn-primary:hover {
+      box-shadow: 0 12px 30px rgba(229, 184, 91, 0.38);
+    }
+
+    .btn-outline {
+      background: var(--bg-card-2);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      border-radius: 8px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 68px 0 42px;
+      text-align: center;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 184, 91, 0.35);
+      margin-bottom: 20px;
+    }
+
+    .pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4.4vw, 3.25rem);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 16px;
+    }
+
+    h1 .accent {
+      background: linear-gradient(90deg, #f6d58e, var(--gold), #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 36px;
+    }
+
+    .meta-bar strong { color: var(--text); }
+
+    .hero-preview {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-preview img {
+      width: 100%;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 36px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      margin-bottom: 8px;
+      font-weight: 800;
+    }
+
+    .section-head p { color: var(--muted); font-size: 0.96rem; }
+
+    /* Feature Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(229, 184, 91, 0.55);
+      transform: translateY(-2px);
+    }
+
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      background: var(--gold-soft);
+      border: 1px solid rgba(229, 184, 91, 0.25);
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 8px;
+      color: var(--gold);
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .shot {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .shot img {
+      width: 100%;
+      display: block;
+      cursor: zoom-in;
+    }
+
+    .shot figcaption {
+      padding: 12px 16px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Download & Checksum box */
+    .download-box {
+      background: linear-gradient(180deg, #161d2c, #111622);
+      border: 1px solid rgba(229, 184, 91, 0.4);
+      border-radius: 18px;
+      padding: 32px 26px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 820px) {
+      .download-box { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    .steps {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .steps li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .step-num {
+      min-width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--gold-soft);
+      color: var(--gold);
+      border: 1px solid rgba(229, 184, 91, 0.45);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.82rem;
+      margin-top: 1px;
+    }
+
+    .checksum-card {
+      background: #0b0e14;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .checksum-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .checksum-val {
+      font-family: Consolas, "Cascadia Code", monospace;
+      font-size: 0.78rem;
+      color: var(--blue);
+      word-break: break-all;
+      background: #121722;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 38px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    footer a { color: var(--gold); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 8, 13, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 99;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 96vw;
+      max-height: 92vh;
+      border-radius: 12px;
+      border: 1px solid var(--gold);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.7);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">V</div>
+        <span>VBOT &amp; VToolSro</span>
+        <span class="sub">v1.0.11</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#tinh-nang">Tính năng</a>
+        <a href="#giao-dien">Giao diện</a>
+        <a href="#tai-ve">Tải về &amp; Cài đặt</a>
+        <a href="https://www.facebook.com/viet.toan.nguyen.686560" target="_blank" rel="noopener">Facebook</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.11/VToolSro.exe">
+        ⬇ Tải v1.0.11
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="pill">
+          <span class="dot"></span>
+          Bản cập nhật mới nhất v1.0.11 — Giao diện Tiếng Việt 100%
+        </div>
+        <h1>
+          Tự động hóa Silkroad mượt mà với <span class="accent">VBOT Pro</span>
+        </h1>
+        <p>
+          Tích hợp trọn bộ trong VToolSro: Quản lý Đa Acc chuyên nghiệp, Lưới kỹ năng in-game 3 cột gọn gàng,
+          Auto Ghost chuẩn PK2, Tự động PvP theo Chủ Party, Đi buôn 6 tuyến &amp; Canh hàng TCVN3.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.11/VToolSro.exe">
+            ⬇ Tải ngay VBOT / VToolSro v1.0.11
+          </a>
+          <a class="btn btn-outline" href="#tai-ve">
+            📘 Hướng dẫn cài đặt
+          </a>
+          <a class="btn btn-outline" href="https://www.facebook.com/viet.toan.nguyen.686560" target="_blank" rel="noopener">
+            💬 Hỗ trợ Facebook
+          </a>
+        </div>
+        <div class="meta-bar">
+          <span>Phiên bản: <strong>1.0.11.0</strong></span>
+          <span>•</span>
+          <span>Dung lượng: <strong>60.2 MB</strong></span>
+          <span>•</span>
+          <span>Hỗ trợ: <strong>Windows 10 / 11 (.NET 8.0 x86)</strong></span>
+          <span>•</span>
+          <span>Tự động cập nhật OTA</span>
+        </div>
+
+        <div class="hero-preview">
+          <img src="assets/vbot-overview.png" alt="Giao diện VToolSro & VBOT" onclick="openLightbox(this.src)" />
+        </div>
+      </div>
+    </section>
+
+    <section id="tinh-nang">
+      <div class="container">
+        <div class="section-head">
+          <h2>Tính năng nổi bật trên VBOT v1.0.11</h2>
+          <p>Thiết kế tối ưu cho người chơi Silkroad Việt Nam — chạy mượt nhiều tài khoản, thao tác trực quan.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Bảng kỹ năng dạng lưới in-game</h3>
+            <p>Bố cục 3 cột không cuộn ngang (Buff ngay dưới Tấn công), ưu tiên kỹ năng ở trên, ra trước kỹ năng theo ms, bỏ qua đếm DOT Thủ Lĩnh/Khổng lồ và đánh cùng mục tiêu Chủ Party.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👑</div>
+            <h3>Quản lý Đa Acc Pro</h3>
+            <p>Vào thẳng Bot không cần cửa sổ đăng nhập; chia nhóm server; tích / Ctrl chọn nhiều acc; thao tác hàng loạt lấy tọa độ, đặt bán kính luyện cấp, Auto PvP, theo sau, đi buôn, ẩn/hiện Client.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">👻</div>
+            <h3>Auto Ghost chuẩn PK2</h3>
+            <p>Tự đọc dữ liệu Media.pk2 để căn delay khớp animation; tạo sẵn combo Asian/EU, tự khớp vũ khí sát thương cao nhất trong rương và tự động lưu combo.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚔️</div>
+            <h3>Tự động PvP &amp; Học tất cả skill</h3>
+            <p>Ưu tiên tấn công cùng mục tiêu địch với Chủ Party; chế độ Học tất cả kỹ năng tự động dừng Bot khi học và tự tiếp tục luyện cấp ngay sau khi học xong.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Bảo vệ, Đá Khảm &amp; STR/INT</h3>
+            <p>Tự dùng cuộn giấy Buff &amp; Đá Khảm (Socket) cả khi Clientless; tự động nâng điểm STR/INT lưu vĩnh viễn; tự dùng bùa phản hồi và gửi đồ kho Guild theo lịch.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🐪</div>
+            <h3>Đi buôn 6 tuyến &amp; Canh hàng</h3>
+            <p>Tích hợp sẵn kịch bản Trường An ↔ Đôn Hoàng ↔ Hoa Điền; quét Trader/Thief theo bán kính cài đặt và tự xuất cảnh báo chuẩn bảng mã TCVN3.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="giao-dien">
+      <div class="container">
+        <div class="section-head">
+          <h2>Hình ảnh giao diện</h2>
+          <p>Bấm vào ảnh để phóng to xem chi tiết.</p>
+        </div>
+        <div class="gallery">
+          <figure class="shot">
+            <img src="assets/vbot-overview.png" alt="VToolSro & VBOT tích hợp" onclick="openLightbox(this.src)" />
+            <figcaption>Giao diện VToolSro tích hợp VBOT, Auto Ghost, Quản lý Mbot/Sbot &amp; thanh tài khoản phía dưới.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/vbot-skills.png" alt="Giao diện Kỹ năng 3 cột gọn gàng" onclick="openLightbox(this.src)" />
+            <figcaption>Tab Kỹ năng 3 cột gọn gàng: Lưới icon in-game, Tấn công + Buff ở giữa, tùy chọn chiến đấu sát mép phải.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="tai-ve">
+      <div class="container">
+        <div class="download-box">
+          <div>
+            <h2 style="font-size: 1.6rem; margin-bottom: 8px;">Tải về &amp; Cài đặt trong 1 phút</h2>
+            <p style="color: var(--muted); font-size: 0.94rem;">
+              Tải trực tiếp từ GitHub Releases chính thức, tự kiểm tra mã SHA-256 an toàn tuyệt đối.
+            </p>
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <span>Cài <a href="https://dotnet.microsoft.com/en-us/download/dotnet/8.0" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">.NET 8.0 Desktop Runtime (x86)</a> nếu máy chưa cài.</span>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <span>Tải <strong>VToolSro.exe</strong> và chép vào thư mục chứa game Silkroad (cùng chỗ với <code>sro_client.exe</code>).</span>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <span>Chạy bằng quyền <strong>Run as Administrator</strong> → vào tab <strong>VBOT (Tiếng Việt)</strong> → bấm <strong>Khởi động VBOT</strong>.</span>
+              </li>
+            </ol>
+            <div style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;">
+              <a class="btn btn-primary" href="https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.11/VToolSro.exe">
+                ⬇ Tải VToolSro.exe (v1.0.11)
+              </a>
+              <a class="btn btn-outline" href="https://github.com/cucu9x123/vtoolsro-license/releases" target="_blank" rel="noopener">
+                📦 Xem tất cả bản phát hành
+              </a>
+            </div>
+          </div>
+
+          <div class="checksum-card">
+            <div class="checksum-label">Thông tin bản phát hành v1.0.11</div>
+            <div style="font-size: 0.86rem; color: var(--muted); margin-bottom: 12px;">
+              <div>Tên tệp: <strong style="color: var(--text);">VToolSro.exe</strong></div>
+              <div>Gói VBOT: <strong style="color: var(--text);">1.0.43-skills-flush-compact</strong></div>
+              <div>Dung lượng: <strong style="color: var(--text);">63,171,072 bytes</strong></div>
+            </div>
+            <div class="checksum-label">Mã kiểm tra SHA-256</div>
+            <div class="checksum-val" id="shaText">9F0DBA3974223FD950A0481019A268B6BD6FE85CCBCD92FEA0D78E98706D2906</div>
+            <button class="btn btn-outline btn-sm" style="width: 100%;" onclick="copySha()">
+              📋 Sao chép SHA-256
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>
+        VBOT &amp; VToolSro — Phát triển bởi <strong>Nguyễn Việt Toàn</strong> •
+        <a href="https://www.facebook.com/viet.toan.nguyen.686560" target="_blank" rel="noopener">Facebook Hỗ trợ</a> •
+        <a href="https://github.com/cucu9x123/vtoolsro-license/releases" target="_blank" rel="noopener">GitHub Releases</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <img id="lightboxImg" src="" alt="Xem ảnh lớn" />
+  </div>
+
+  <script>
+    function openLightbox(src) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('open');
+    }
+    function copySha() {
+      const text = document.getElementById('shaText').textContent.trim();
+      navigator.clipboard.writeText(text).then(function () {
+        alert('Đã sao chép mã SHA-256!');
+      });
+    }
+  </script>
+</body>
+</html>
