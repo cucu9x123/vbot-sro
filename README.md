@@ -1,10 +1,10 @@
 <div align="center">
 
-# ⚔️ VBOT — Bot Silkroad Tiếng Việt Toàn Diện (v1.0.12)
+# ⚔️ VBOT — Bot Silkroad Tiếng Việt Toàn Diện (v1.0.13)
 
 **Giao diện Tiếng Việt 100% • Bộ cài đặt VBOT_Setup.exe (18 MB) • Tự động cập nhật khi khởi động • Quản lý Đa Acc Pro • Auto Ghost chuẩn PK2**
 
-[![Version](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.0.12-E5B85B?style=for-the-badge)](https://github.com/cucu9x123/vbot-sro)
+[![Version](https://img.shields.io/badge/Phi%C3%AAn%20b%E1%BA%A3n-v1.0.13-E5B85B?style=for-the-badge)](https://github.com/cucu9x123/vbot-sro)
 [![Setup](https://img.shields.io/badge/B%E1%BB%99%20c%C3%A0i%20%C4%91%E1%BA%B7t-18.00%20MB-10B981?style=for-the-badge)](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Setup.exe)
 [![Platform](https://img.shields.io/badge/H%E1%BB%87%20%C4%91i%E1%BB%81u%20h%C3%A0nh-Windows%2010%2F11-2563EB?style=for-the-badge&logo=windows)](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Setup.exe)
 [![AutoUpdate](https://img.shields.io/badge/T%E1%BB%B1%20%C4%91%E1%BB%99ng%20c%E1%BA%ADp%20nh%E1%BA%ADt-OTA%20GitHub-6366F1?style=for-the-badge)](https://cucu9x123.github.io/vbot-sro/)
@@ -12,7 +12,7 @@
 <br/>
 
 <a href="https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Setup.exe">
-  <img src="https://img.shields.io/badge/%E2%AC%87%20T%E1%BA%A2I%20B%E1%BB%98%20C%C3%80I%20%C4%90%E1%BA%B6T%20VBOT%20v1.0.12%20(18%20MB)-E5B85B?style=for-the-badge&logoColor=111827" height="46" alt="Tải Bộ cài đặt VBOT v1.0.12"/>
+  <img src="https://img.shields.io/badge/%E2%AC%87%20T%E1%BA%A2I%20B%E1%BB%98%20C%C3%80I%20%C4%90%E1%BA%B6T%20VBOT%20v1.0.13%20(18%20MB)-E5B85B?style=for-the-badge&logoColor=111827" height="46" alt="Tải Bộ cài đặt VBOT v1.0.13"/>
 </a>
 
 <br/>
@@ -34,7 +34,7 @@
 
 ---
 
-## ✨ Tính năng nổi bật của VBOT v1.0.12
+## ✨ Tính năng nổi bật của VBOT v1.0.13
 
 | Nhóm tính năng | Chi tiết nổi bật |
 |---|---|
@@ -50,12 +50,12 @@
 
 ---
 
-## 📥 Tải về VBOT v1.0.12 (Chính thức)
+## 📥 Tải về VBOT v1.0.13 (Chính thức)
 
 | Phiên bản tải | Dung lượng | Mã kiểm tra SHA-256 |
 |---|---|---|
-| 💿 **[VBOT_Setup.exe](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Setup.exe)** *(Bộ cài đặt chuẩn Windows — khuyên dùng)* | `18.00 MB` | `4DAFF2FCBE6047BEF171571BE2D20C57B81F6093D77B45C8C78221A2BBF5535C` |
-| 📦 **[VBOT_Full.zip](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip)** *(Bản giải nén không mã hóa / gói Auto-Update)* | `24.52 MB` | `052F2A89E4286B664FED1118B1B5E936E0D4CFBBAF3EA57A57F5A68EB667CE76` |
+| 💿 **[VBOT_Setup.exe](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Setup.exe)** *(Bộ cài đặt chuẩn Windows — khuyên dùng)* | `18.01 MB` | `CB78023A5DB7D08B75017E0FA6649B17ECD18E28E4695B0016D715C9498877A8` |
+| 📦 **[VBOT_Full.zip](https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip)** *(Bản giải nén không mã hóa / gói Auto-Update)* | `24.54 MB` | `7F44B8610B09BC911EED5B01B063C5875CB3E8E5B9EFC14B8D3B1962DCD1566E` |
 
 ---
 

@@ -1,9 +1,9 @@
 {
-  "version": "1.0.12",
-  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/v1.0.12/VBOT_Full.zip",
+  "version": "1.0.13",
+  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.13/VBOT_Full.zip",
   "fallbackUrl": "https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip",
-  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/v1.0.12/VBOT_Setup.exe",
-  "sha256": "052F2A89E4286B664FED1118B1B5E936E0D4CFBBAF3EA57A57F5A68EB667CE76",
-  "setupSha256": "4DAFF2FCBE6047BEF171571BE2D20C57B81F6093D77B45C8C78221A2BBF5535C",
-  "notes": "VBOT v1.0.12:\n• Đổi toàn bộ tên tệp, thư viện DLL và tiêu đề cửa sổ/taskbar sang VBOT.\n• Ra mắt bộ cài đặt VBOT_Setup.exe chuẩn Windows (tự tạo Desktop/Start Menu, tự kiểm tra .NET 8 x86).\n• Tích hợp tự động kiểm tra và cập nhật phiên bản mới ngay khi khởi động VBOT (giữ nguyên dữ liệu User/)."
+  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.13/VBOT_Setup.exe",
+  "sha256": "7F44B8610B09BC911EED5B01B063C5875CB3E8E5B9EFC14B8D3B1962DCD1566E",
+  "setupSha256": "CB78023A5DB7D08B75017E0FA6649B17ECD18E28E4695B0016D715C9498877A8",
+  "notes": "VBOT v1.0.13:\n• Nâng cấp phiên bản VBOT lên v1.0.13, đồng bộ hệ thống tự động cập nhật OTA từ GitHub Releases.\n• Kiểm chứng toàn bộ 73 thư viện VBOT (0 lỗi), chạy ổn định và giữ nguyên dữ liệu tài khoản User/ khi cập nhật."
 }
