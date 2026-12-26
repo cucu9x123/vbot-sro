@@ -1,9 +1,9 @@
 {
-  "version": "1.0.13",
-  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.13/VBOT_Full.zip",
+  "version": "1.0.14",
+  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.14/VBOT_Full.zip",
   "fallbackUrl": "https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip",
-  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.13/VBOT_Setup.exe",
-  "sha256": "7F44B8610B09BC911EED5B01B063C5875CB3E8E5B9EFC14B8D3B1962DCD1566E",
-  "setupSha256": "CB78023A5DB7D08B75017E0FA6649B17ECD18E28E4695B0016D715C9498877A8",
-  "notes": "VBOT v1.0.13:\n• Nâng cấp phiên bản VBOT lên v1.0.13, đồng bộ hệ thống tự động cập nhật OTA từ GitHub Releases.\n• Kiểm chứng toàn bộ 73 thư viện VBOT (0 lỗi), chạy ổn định và giữ nguyên dữ liệu tài khoản User/ khi cập nhật."
+  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.14/VBOT_Setup.exe",
+  "sha256": "9DBFCCA529DF3FCCCF3EE3AF2B8B1E9B433CAE77585DB831DB0603208068B809",
+  "setupSha256": "C7AC79CF6D8493336116FDE3EE9617DE8584267FA4E3887349B142AEC8384D6C",
+  "notes": "VBOT v1.0.14:\n• Sửa lỗi tự đăng nhập / chọn máy chủ và giải phóng phiên chính trong Quản lý Đa Acc.\n• Nâng cấp & sửa lỗi Auto Ghost và Trợ lý AI / Mua đồ F10.\n• Kiểm chứng toàn bộ 73 thư viện VBOT (0 lỗi), cập nhật tự động giữ nguyên dữ liệu User/."
 }
