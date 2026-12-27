@@ -1,9 +1,9 @@
 {
-  "version": "1.0.16",
-  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.16/VBOT_Full.zip",
+  "version": "1.0.17",
+  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.17/VBOT_Full.zip",
   "fallbackUrl": "https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip",
-  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.16/VBOT_Setup.exe",
-  "sha256": "C3EA140C29FC0F9F66F582BD73436818A8C2A91FF3D90FC3C6E403ABA943E847",
-  "setupSha256": "7E2048B55BFACE66F6B3A5273866ACACB10ABF9CE2A0BFCB6EF06F2BA1BEA116",
-  "notes": "VBOT v1.0.16:\n• Nâng cấp tính năng Farm Luân Phiên & Quản lý Đa Acc (VBOT.SessionAccounts).\n• Nâng cấp tự động gửi / nhận đồ Kho Guild Farm (VBOT.GuildFarm).\n• Kiểm chứng toàn bộ 73 thư viện VBOT (29,974 phương thức — 0 lỗi), tự động cập nhật giữ nguyên dữ liệu User/."
+  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.17/VBOT_Setup.exe",
+  "sha256": "629DD675B240EF9C80B9712B09B9CC87D9BC1C1A6B6640745DDB287437918946",
+  "setupSha256": "3C26EA663BE1DA32C0D19DE93ACBDFF9BFE34A44EFE3299C9D78FFF2F34FBD8E",
+  "notes": "VBOT v1.0.17:\n• Hoàn thiện & nâng cấp luồng Farm Luân Phiên, chuyển đồ sang acc tiếp theo (VBOT.SessionAccounts & VBOT.GuildFarm).\n• Kiểm chứng toàn bộ 73 thư viện VBOT (30,739 phương thức — 0 lỗi), tự động cập nhật giữ nguyên dữ liệu User/."
 }
