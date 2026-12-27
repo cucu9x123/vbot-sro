@@ -1,9 +1,9 @@
 {
-  "version": "1.0.15",
-  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.15/VBOT_Full.zip",
+  "version": "1.0.16",
+  "downloadUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.16/VBOT_Full.zip",
   "fallbackUrl": "https://github.com/cucu9x123/vbot-sro/releases/latest/download/VBOT_Full.zip",
-  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.15/VBOT_Setup.exe",
-  "sha256": "3A77DC2C94A086889F1F70590DEFFC9DC6F4647EF2208E3E6D5F401BE316BCA0",
-  "setupSha256": "A93E9B08BC2D134DB1ACA4AA7A3CF360CA1CFAAF950E3C288FB78FC6482FC570",
-  "notes": "VBOT v1.0.15:\n• Tích hợp tự động dùng kỹ năng Nasrun (Devil/Angel Spirit).\n• Sửa lỗi Ẩn / Hiện cửa sổ Client game ổn định hơn.\n• Kiểm chứng toàn bộ 73 thư viện VBOT (0 lỗi), tự động cập nhật giữ nguyên dữ liệu User/."
+  "setupUrl": "https://github.com/cucu9x123/vbot-sro/releases/download/1.0.16/VBOT_Setup.exe",
+  "sha256": "C3EA140C29FC0F9F66F582BD73436818A8C2A91FF3D90FC3C6E403ABA943E847",
+  "setupSha256": "7E2048B55BFACE66F6B3A5273866ACACB10ABF9CE2A0BFCB6EF06F2BA1BEA116",
+  "notes": "VBOT v1.0.16:\n• Nâng cấp tính năng Farm Luân Phiên & Quản lý Đa Acc (VBOT.SessionAccounts).\n• Nâng cấp tự động gửi / nhận đồ Kho Guild Farm (VBOT.GuildFarm).\n• Kiểm chứng toàn bộ 73 thư viện VBOT (29,974 phương thức — 0 lỗi), tự động cập nhật giữ nguyên dữ liệu User/."
 }
